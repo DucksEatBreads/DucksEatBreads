@@ -81,7 +81,11 @@
 			  <br> <u> $\color{#944b59}{\textsf{i don't play about them}}$
 				  <br> <u> $\color{#944b59}{\textsf{@music-town's Soup is Good Food by Dead Kennedys and It's Begnning to Look A Lot like Christmas by Bing Crisby lmao}}$ 
 				  <br> <u> $\color{#944b59}{\textsf{@Knox-Event's Riot by Dead Kennedys}}$
+
+<br> <u> $\color{#944b59}{\textsf{naughty list of @PT-OF-CHRISTMAS?? }}$
+
 </details>
+
 
 
 <div align="right">
