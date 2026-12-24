@@ -77,7 +77,7 @@
     <summary>  $\color{#944b59}{\textsf{click 4 ponytown titles}}$</summary>
 		  <u> $\color{#944b59}{\textsf{@pt-hall-of-media + @ponychievements + @Ponytowns-rewards + @entitlement-town + @bug-town + @piddlesjet + @marvelous-pt + @ponytowndetectivecomicawards‘s John Jones}}$
 			   <br> <u> $\color{#944b59}{\textsf{@ponytowncosplayers + @paw-town + @choco-town + @casinotown + @pt-everypony + @THE-TEMPIST + @piddlesjet + @Knox-Event}}$
-				<br> <u> $\color{#944b59}{\textsf{+@juminotown + @pt-fandom + @PonyTown-collective + @SPECTERS-PUPPETS's John Constantine}}$
+				<br> <u> $\color{#944b59}{\textsf{+@juminotown + @pt-fandom + @PonyTown-collective + @SPECTERS-PUPPETS + @PT-LIMINAL-TITLES's John Constantine}}$
 			<br> <u> $\color{#944b59}{\textsf{@kaotown's John Constantine's biggest fan ᕙ( •̀ ᗜ •́ )ᕗ}}$
 			  <br> <u> $\color{#944b59}{\textsf{i don't play about them}}$
 				  <br> <u> $\color{#944b59}{\textsf{@pt-pokemon's Clemont}}$
